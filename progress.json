@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T08:20:01.229Z",
+  "generated_at": "2026-11-29T08:21:30.881Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1226,9 +1226,9 @@
       "url": "https://www.deep-ml.com/problems/144",
       "path": "problems/0144-apriori-frequent-itemset-mining",
       "first_solved_at": "2026-11-29T08:20:03.499Z",
-      "last_pushed_at": "2026-11-29T08:20:03.499Z",
+      "last_pushed_at": "2026-11-29T08:21:33.176Z",
       "language": "python",
-      "lines": 70
+      "lines": 138
     }
   }
 }
