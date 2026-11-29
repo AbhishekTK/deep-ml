@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T14:52:29.747Z",
+  "generated_at": "2026-11-29T08:20:01.229Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1216,6 +1216,19 @@
       "last_pushed_at": "2026-11-28T14:52:31.157Z",
       "language": "python",
       "lines": 30
+    },
+    "problem:144": {
+      "kind": "problem",
+      "id": "144",
+      "title": "Apriori Frequent Itemset Mining",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/144",
+      "path": "problems/0144-apriori-frequent-itemset-mining",
+      "first_solved_at": "2026-11-29T08:20:03.499Z",
+      "last_pushed_at": "2026-11-29T08:20:03.499Z",
+      "language": "python",
+      "lines": 70
     }
   }
 }
