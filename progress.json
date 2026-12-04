@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T09:36:01.994Z",
+  "generated_at": "2026-12-04T10:52:18.871Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1281,6 +1281,19 @@
       "last_pushed_at": "2026-12-03T09:36:04.652Z",
       "language": "python",
       "lines": 54
+    },
+    "problem:152": {
+      "kind": "problem",
+      "id": "152",
+      "title": "Implementing ROUGE Score",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/152",
+      "path": "problems/0152-implementing-rouge-score",
+      "first_solved_at": "2026-12-04T10:52:21.130Z",
+      "last_pushed_at": "2026-12-04T10:52:21.130Z",
+      "language": "python",
+      "lines": 23
     }
   }
 }
