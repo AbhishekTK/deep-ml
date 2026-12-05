@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T10:52:18.871Z",
+  "generated_at": "2026-12-05T08:43:03.084Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1294,6 +1294,19 @@
       "last_pushed_at": "2026-12-04T10:52:21.130Z",
       "language": "python",
       "lines": 23
+    },
+    "problem:153": {
+      "kind": "problem",
+      "id": "153",
+      "title": "StepLR Learning Rate Scheduler",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/153",
+      "path": "problems/0153-steplr-learning-rate-scheduler",
+      "first_solved_at": "2026-12-05T08:43:05.208Z",
+      "last_pushed_at": "2026-12-05T08:43:05.208Z",
+      "language": "python",
+      "lines": 13
     }
   }
 }
