@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T04:53:39.862Z",
+  "generated_at": "2026-12-09T17:20:06.157Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1346,6 +1346,19 @@
       "last_pushed_at": "2026-12-08T04:53:42.583Z",
       "language": "python",
       "lines": 14
+    },
+    "problem:159": {
+      "kind": "problem",
+      "id": "159",
+      "title": "Incremental Mean for Online Reward Estimation",
+      "difficulty": "easy",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/159",
+      "path": "problems/0159-incremental-mean-for-online-reward-estimation",
+      "first_solved_at": "2026-12-09T17:20:09.115Z",
+      "last_pushed_at": "2026-12-09T17:20:09.115Z",
+      "language": "python",
+      "lines": 11
     }
   }
 }
