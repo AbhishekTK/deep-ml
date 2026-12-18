@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T17:48:37.363Z",
+  "generated_at": "2026-12-18T14:02:09.721Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1463,6 +1463,19 @@
       "last_pushed_at": "2026-12-17T17:48:35.246Z",
       "language": "python",
       "lines": 33
+    },
+    "problem:165": {
+      "kind": "problem",
+      "id": "165",
+      "title": "Compute Discounted Return",
+      "difficulty": "easy",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/165",
+      "path": "problems/0165-compute-discounted-return",
+      "first_solved_at": "2026-12-18T14:02:12.720Z",
+      "last_pushed_at": "2026-12-18T14:02:12.720Z",
+      "language": "python",
+      "lines": 17
     }
   }
 }
