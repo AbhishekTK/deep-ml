@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T14:02:09.721Z",
+  "generated_at": "2026-12-19T07:05:39.989Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1476,6 +1476,19 @@
       "last_pushed_at": "2026-12-18T14:02:12.720Z",
       "language": "python",
       "lines": 17
+    },
+    "problem:163": {
+      "kind": "problem",
+      "id": "163",
+      "title": "Gradient Bandit Action Selection",
+      "difficulty": "medium",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/163",
+      "path": "problems/0163-gradient-bandit-action-selection",
+      "first_solved_at": "2026-12-19T07:05:42.872Z",
+      "last_pushed_at": "2026-12-19T07:05:42.872Z",
+      "language": "python",
+      "lines": 40
     }
   }
 }
