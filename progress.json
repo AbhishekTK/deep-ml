@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T07:05:39.989Z",
+  "generated_at": "2026-12-20T15:35:19.331Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1489,6 +1489,19 @@
       "last_pushed_at": "2026-12-19T07:05:42.872Z",
       "language": "python",
       "lines": 40
+    },
+    "problem:166": {
+      "kind": "problem",
+      "id": "166",
+      "title": "Evaluate Expected Value in a Markov Decision Process",
+      "difficulty": "medium",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/166",
+      "path": "problems/0166-evaluate-expected-value-in-a-markov-decision-process",
+      "first_solved_at": "2026-12-20T15:35:23.023Z",
+      "last_pushed_at": "2026-12-20T15:35:23.023Z",
+      "language": "python",
+      "lines": 26
     }
   }
 }
