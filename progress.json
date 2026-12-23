@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T17:22:31.648Z",
+  "generated_at": "2026-12-23T15:07:11.183Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1528,6 +1528,19 @@
       "last_pushed_at": "2026-12-22T17:22:34.485Z",
       "language": "python",
       "lines": 58
+    },
+    "problem:171": {
+      "kind": "problem",
+      "id": "171",
+      "title": "Minimax Algorithm for Tic-Tac-Toe",
+      "difficulty": "medium",
+      "category": "Game Theory",
+      "url": "https://www.deep-ml.com/problems/171",
+      "path": "problems/0171-minimax-algorithm-for-tic-tac-toe",
+      "first_solved_at": "2026-12-23T15:07:14.169Z",
+      "last_pushed_at": "2026-12-23T15:07:14.169Z",
+      "language": "python",
+      "lines": 88
     }
   }
 }
