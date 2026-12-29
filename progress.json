@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T08:51:22.976Z",
+  "generated_at": "2026-12-29T17:16:18.511Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1593,6 +1593,19 @@
       "last_pushed_at": "2026-12-28T08:51:27.091Z",
       "language": "python",
       "lines": 14
+    },
+    "problem:185": {
+      "kind": "problem",
+      "id": "185",
+      "title": "Optical Flow EPE with Masks (OmniWorld-style metric)",
+      "difficulty": "medium",
+      "category": "Computer Vision",
+      "url": "https://www.deep-ml.com/problems/185",
+      "path": "problems/0185-optical-flow-epe-with-masks-omniworld-style-metric",
+      "first_solved_at": "2026-12-29T17:16:21.527Z",
+      "last_pushed_at": "2026-12-29T17:16:21.527Z",
+      "language": "python",
+      "lines": 131
     }
   }
 }
